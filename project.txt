@@ -1,1 +1,69 @@
+Home.jsx, App.jsx, main.jsx, Notes.jsx, SignIn.jsx, SignUp.jsx, Student.jsx, session.jsx, index.css, 
+useAuthStore.jsx, supabaseClient.jsx, useNotesStore.jsx, useStudentStore.jsx, Protected.jsx, Students.jsx
+
+
+main.jsx = Entry point of the React application. It renders the main App component.
+App.jsx	= Defines the main application structure and routing.
+App.css	= Contains styling for the application.
+index.css = Contains global CSS styles.
+supabase.jsx = Establishes the connection between React and Supabase.
+store files = Manage application data and state using Zustand.
+components = Store reusable UI components.
+pages = Contain different screens of the application.
+
+
+1. main.jsx
+It is the entry point of the React application. It connects all components, defines routes 
+for different pages and renders the application using React DOM.
+2. Home.jsx
+It displays the home page with SignUp and SignIn buttons. It uses useNavigate() to redirect 
+users to the respective pages.
+3. SignUp.jsx
+It allows new users to register by entering their name, email and password. It validates 
+the information and creates an account using Supabase Authentication.
+4. SignIn.jsx
+It allows existing users to log in using their email and password. It verifies credentials 
+through Supabase and redirects users to the Notes page after successful login.
+5. Protected.jsx
+It protects important pages from unauthorized access. It allows logged-in users to access 
+protected pages and redirects other users to the SignIn page.
+6. session.jsx
+It checks and restores the user's login session when the application starts or reloads. It 
+updates the authentication state whenever login or logout occurs.
+7. App.jsx
+It provides the main layout of the application after login. It displays the user's information, Notes component and Logout button.
+8. Notes.jsx
+It provides the interface for creating, viewing, editing and deleting notes. It takes user input and uses the Notes store to perform database operations.
+9. supabaseClient.jsx
+It establishes the connection between the React application and Supabase. It uses the project
+URL and anonymous key to create a Supabase client.
+10. useAuthStore.jsx
+It manages authentication using Zustand. It contains functions for user registration, login,
+logout and updating user information.
+11. useNotesStore.jsx
+It manages notes data using Zustand. It performs CRUD operations (Create, Read, Update and 
+Delete) on the Supabase notes table.
+12. Student.jsx
+It displays the Student Exam Result page along with the logged-in user's information. It also 
+provides a Logout button to end the session.
+13. Students.jsx
+It contains almost the same functionality as Student.jsx. It is currently not used in the 
+routing system because main.jsx imports Student.jsx.
+14. useStudentStore.jsx
+It manages student records using Zustand. It contains functions to add, fetch, update and 
+delete student records from the Supabase database.
+15. index.css
+It contains the styling of the application, including colors, fonts, buttons, spacing, borders
+and layouts. It provides reusable CSS classes to maintain a consistent design across pages.
+
+
+
+My project is a secure Notes Management System built using React, Supabase and Zustand. First,
+users can register or log in using email and password. Supabase handles authentication,
+while Zustand manages the user state. Protected routes ensure that only authenticated users 
+can access the Notes page. After login, users can create, view, update and delete their 
+notes. All notes are stored in the Supabase database, and users can log out securely."
+
+
+
 
